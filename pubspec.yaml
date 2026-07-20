@@ -40,7 +40,7 @@ dependencies:
   
   # Time and timezone handling
   timezone: ^0.9.2
-  intl: ^0.19.0
+  intl: ^0.20.2
   
   # HTTP requests for world clock API
   http: ^1.1.0

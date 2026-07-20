@@ -1,5 +1,7 @@
 # modernclock
 
+[![Live Demo](https://img.shields.io/badge/demo-live-blue.svg)](https://jain2309.github.io/modernclock/)
+
 A new Flutter project.
 
 ## Getting Started

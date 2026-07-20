@@ -77,7 +77,7 @@ class ModernClockApp extends StatelessWidget {
         elevation: 0,
         scrolledUnderElevation: 1,
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         elevation: 3,
         shadowColor: Colors.black.withOpacity(0.1),
         shape: RoundedRectangleBorder(
@@ -145,7 +145,7 @@ class ModernClockApp extends StatelessWidget {
         elevation: 0,
         scrolledUnderElevation: 1,
       ),
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         elevation: 3,
         shadowColor: Colors.black.withOpacity(0.3),
         shape: RoundedRectangleBorder(
